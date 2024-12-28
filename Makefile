@@ -16,6 +16,6 @@ init:
 	@echo "Finished initalizing lab. Run vivado on the generated .xpr file to open the project."
 
 submit:
-	@rm -f labX_submission.zip
-	@zip -j labX_submission.zip $(FILES)
-	@echo "Generated labX_submission.zip. Please rename it and submit. If there are any errors, please check if all of your files are in the right places. Congrats on finishing!"
+	@rm -f lab2_submission.zip
+	@zip -j lab2_submission.zip $(FILES)
+	@echo "Generated lab2_submission.zip. If there are any errors, please check if all of your files are in the right places. Congrats on finishing!"
