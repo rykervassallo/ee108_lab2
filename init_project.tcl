@@ -37,3 +37,5 @@ set_property -dict [list \
 	CONFIG.CLKOUT3_JITTER {193.443} \
 	CONFIG.CLKOUT3_PHASE_ERROR {233.292} \
 ] [get_ips clk_wiz_0]
+
+start_gui
