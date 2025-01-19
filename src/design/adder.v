@@ -1,9 +1,10 @@
 module adder (
-
+    //define your inputs and outputs
 );
 
-// your implementation goes here!
+//create any intermediate signals here
 
+//assign outputs appropriately 
 
 
 endmodule

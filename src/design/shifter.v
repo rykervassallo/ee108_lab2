@@ -1,8 +1,10 @@
 module shifter (
-
+    //define your inputs and outputs
 );
 
-// your implementation goes here!
+//develop any intermediate signals here (you may not need any)
+
+//develop the output here
 
 
 

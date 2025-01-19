@@ -4,8 +4,17 @@ module float_add (
     output wire [7:0] result
 );
 
-// your implementation goes here!
+// remember what must be done: 
+//align the inputs (read textbook)
+//add the mantissas
+//develop the result (read the assumptions in the handout)
 
+//declare any intermediate signals
 
+//align 
+
+//add
+
+//develop result
 
 endmodule

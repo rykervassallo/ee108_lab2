@@ -1,9 +1,9 @@
 module big_number_first (
-
+    //define your inputs and outputs
 );
 
-// your implementation goes here!
+//develop any intermediate signals you may need (you may not need any)
 
-
+//assign your outputs appropriately
 
 endmodule
