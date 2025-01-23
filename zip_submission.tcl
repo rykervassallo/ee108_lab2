@@ -1,3 +1,4 @@
+cd [file dirname [file normalize [info script]]]
 set FILES {src/design/float_add.v \
     src/design/big_number_first.v \
     src/design/shifter.v \
